@@ -1,3 +1,3 @@
-module github.com/ngfalabella/LinkVote
+module github.com/ngfalabella/linkvote
 
 go 1.26.5
