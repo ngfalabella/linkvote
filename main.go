@@ -21,6 +21,7 @@ func main() {
 	addr := fmt.Sprintf(":%d", port)
 
 	mux.HandleFunc("/health", handlerHealth)
+	mux.HandleFunc(())
 
 	log.Println("Servidor corriendo en puerto:", port)
 	err := http.ListenAndServe(addr, mux)

@@ -3,12 +3,12 @@ package domain
 import "time"
 
 type Option struct {
-	IdOptions int
-	Text      string
+	IdOptions int    `json:"id_option"`
+	Text      string `json:"text"`
 }
 
 type Poll struct {
-	Id          int       `json:"id"`
+	ID          int       `json:"id"`
 	Titulo      string    `json:"title"`
 	Opciones    []Option  `json:"options"`
 	Estado      string    `json:"state"`
